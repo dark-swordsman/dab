@@ -43,6 +43,11 @@ Rules for both:
 - If Unity generated `.meta` files in the copy for files that lack one in the repository, the sync lists them; run it with `--pull-metas` to bring them back, then commit them.
 - An MCP server for the Unity Editor (`mcp-unity`) may be available for inspecting scenes, reading console logs, recompiling scripts and running tests. It only works while the Editor is open with the test project loaded.
 
+## Versioning
+
+- The version in `package.json` follows semantic versioning.
+- It stays at `0.0.1` until the bare minimum works in Unity; `0.1.0` is the first functional release.
+
 ## Work tracking
 
 Problems and planned work are tracked in GitHub issues. Reference the issue number in commits and pull requests (`Refs #12`, `Fixes #12`).
