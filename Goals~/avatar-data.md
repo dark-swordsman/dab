@@ -6,6 +6,6 @@ Per-avatar data (configuration and generated assets) lives in the project under 
 
 ## Avatar marker
 
-A small marker component (in `Runtime/`) on the avatar's root holds the avatar's short ID and links it to its data folder. It also marks which avatars are managed by the tool, so the [viewport-ui](../viewport-ui/README.md) can find them.
+A small marker component (in `Runtime/`) on the avatar's root holds the avatar's short ID and links it to its data folder. It also marks which avatars are managed by the tool, so the [viewport-ui](viewport-ui.md) can find them.
 
-Used by the [build pipeline](../build-pipeline/README.md).
+Used by the [build pipeline](build-pipeline/README.md).

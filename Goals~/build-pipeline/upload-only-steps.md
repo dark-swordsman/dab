@@ -1,6 +1,6 @@
 # Upload-only steps
 
-Some steps can only, or should only, run when the avatar is uploaded, for example combining materials. These create a gap between the avatar in the scene and the uploaded avatar, which is an exception to [principles](../../principles/README.md) 7.
+Some steps can only, or should only, run when the avatar is uploaded, for example combining materials. These create a gap between the avatar in the scene and the uploaded avatar, which is an exception to [principles](../principles.md) 7.
 
 Goals for these steps:
 

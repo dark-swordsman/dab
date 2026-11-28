@@ -26,10 +26,11 @@ Every system and feature is described in its own Markdown file, in two places:
 
 Rules for both:
 
-- One folder per feature, described by the `README.md` inside it. Sub-features are child folders; related features at the same level are sibling folders. Paths read like routes (`Goals~/build-pipeline/checks/README.md`).
+- One file per feature, named after the feature (`checks.md`). Related features at the same level are siblings. Paths read like routes (`Goals~/build-pipeline/checks.md`).
+- When a feature gains sub-features, it becomes a folder: move `<feature>.md` to `<feature>/README.md` and put the sub-features beside it. When a folder is left with only its `README.md`, move it back to `<feature>.md`. Fix links to moved files in the same commit.
 - Folder names are lowercase kebab-case.
 - A goal planned for a later stage starts with a `Status: later.` line.
-- Each `README.md` describes its feature and lists its child folders with links.
+- Each `README.md` describes its feature and links to every sub-feature in its folder.
 - Link related features to each other with relative links.
 - `Documentation~/` mirrors the folder structure of `Goals~/` where the same feature exists in both.
 - Keep goals and documentation separate: `Documentation~/` never describes unbuilt behavior, and `Goals~/` is not where implementation details are recorded.

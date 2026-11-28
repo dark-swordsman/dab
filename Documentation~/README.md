@@ -1,6 +1,6 @@
 # Documentation
 
-How the system works as currently implemented. Each folder is one system or feature, described by its `README.md` exactly as it behaves; sub-features are child folders, mirroring the structure of `Goals~/`. This is the basis for user-facing documentation.
+How the system works as currently implemented. Each feature is a Markdown file named after it that describes it exactly as it behaves; a feature with sub-features is a folder with a `README.md`. The structure mirrors `Goals~/`. This is the basis for user-facing documentation.
 
 For intended behavior and design direction, see [Goals~](../Goals~/README.md).
 
