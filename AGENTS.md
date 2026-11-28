@@ -25,9 +25,11 @@ Every system and feature is described in its own Markdown file, in two places:
 
 Rules for both:
 
-- One file per feature. Group related features into a folder with a `README.md` that introduces the system and links to each file in it.
-- Link related files to each other with relative links, so the files form a navigable hierarchy of systems.
-- Each folder's `README.md` lists every file and subfolder in it.
+- One folder per feature, described by the `README.md` inside it. Sub-features are child folders; related features at the same level are sibling folders. Paths read like routes (`Goals~/build-pipeline/checks/README.md`).
+- Folder names are lowercase kebab-case.
+- Each `README.md` describes its feature and lists its child folders with links.
+- Link related features to each other with relative links.
+- `Documentation~/` mirrors the folder structure of `Goals~/` where the same feature exists in both.
 - Keep goals and documentation separate: `Documentation~/` never describes unbuilt behavior, and `Goals~/` is not where implementation details are recorded.
 
 ## Unity specifics

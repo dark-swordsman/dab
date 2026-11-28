@@ -1,6 +1,6 @@
 # Goals
 
-How the system is intended to work. Each file describes one system or feature; folders group related features as they grow. For how the system works as currently implemented, see [Documentation~](../Documentation~/README.md).
+How the system is intended to work. Each folder is one system or feature, described by its `README.md`; sub-features are child folders, so paths read like routes (`build-pipeline/checks`). For how the system works as currently implemented, see [Documentation~](../Documentation~/README.md).
 
 ## Vision
 
@@ -8,8 +8,8 @@ Building a VRChat avatar should need only the Hierarchy, the Project files and t
 
 ## Systems
 
-- [Principles](principles.md): rules every feature follows
-- [Core library](core-library.md): small functions that each perform one plain Unity operation
-- [Build pipeline](build-pipeline.md): how configuration turns into a working avatar, incrementally or from scratch
-- [Avatar data](avatar-data.md): where per-avatar configuration and generated assets are stored
-- [Viewport UI](viewport-ui.md): the in-viewport customizer
+- [principles](principles/README.md): rules every feature follows
+- [core-library](core-library/README.md): small functions that each perform one plain Unity operation
+- [build-pipeline](build-pipeline/README.md): how configuration turns into a working avatar, incrementally or from scratch
+- [avatar-data](avatar-data/README.md): where per-avatar configuration and generated assets are stored
+- [viewport-ui](viewport-ui/README.md): the in-viewport customizer
