@@ -1,5 +1,4 @@
-<h1 align="center">dab</h1>
-<p align="center">Dark's Avatar Builder</p>
+<h1 align="center">DAB - Dark's Avatar Builder</h1>
 
 <p align="center">
   <a href="https://ko-fi.com/darkswordsman"><img src="https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=kofi&logoColor=white" alt="Ko-fi"></a>
