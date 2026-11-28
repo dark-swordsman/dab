@@ -13,6 +13,7 @@ A Unity package (VPM format, installable through VCC or ALCOM) that adds an in-v
 - `Editor/`: editor tooling, viewport UI and build steps (`Dab.Editor` assembly)
 - `Documentation~/`: how the system works as implemented
 - `Goals~/`: how the system is intended to work
+- `Tools~/`: development scripts (not part of the installed package)
 
 Folders ending in `~` are ignored by Unity's importer and need no `.meta` files.
 
@@ -37,7 +38,8 @@ Rules for both:
 
 - Target: Unity 2022.3 with the VRChat Avatars SDK `>=3.7.0` (see `package.json`). VRChat is expected to move to Unity 6; avoid APIs that are deprecated or removed in Unity 6 so the package can migrate without rewrites.
 - Commit the `.meta` file of every asset and folder. Packages installed by VCC/ALCOM are read-only, and Unity ignores assets without a `.meta` there. When adding a file without Unity running, create its `.meta` with a new random GUID; never copy or reuse a GUID.
-- Local development: clone or symlink this repository into a test project's `Packages/` folder so it loads as an embedded package.
+- Local development: this repository is the source of truth. Test in a separate Unity project by copying the package into its `Packages/` folder with `Tools~/sync-to-project.sh <project>` (or set `DAB_TEST_PROJECT`), after every change that needs testing. Never symlink or develop inside the test project's copy; Unity writes into it and those changes are overwritten on the next sync.
+- If Unity generated `.meta` files in the copy for files that lack one in the repository, the sync lists them; run it with `--pull-metas` to bring them back, then commit them.
 - An MCP server for the Unity Editor (`mcp-unity`) may be available for inspecting scenes, reading console logs, recompiling scripts and running tests. It only works while the Editor is open with the test project loaded.
 
 ## Work tracking
