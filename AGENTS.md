@@ -1,0 +1,40 @@
+# AGENTS.md
+
+Instructions for AI coding agents working in this repository.
+
+## What this is
+
+A Unity package (VPM format, installable through VCC or ALCOM) that adds an in-viewport interface for building VRChat avatars. The aim is that building an avatar needs only the Hierarchy, the Project files and the Scene view: options are picked from an overlay in the viewport, like a character customizer in a game, instead of by hand-adding and wiring components.
+
+## Design principles
+
+1. **Stay close to Unity.** Do not build a parallel system on top of Unity. Everything the tool does must map to plain Unity and VRChat SDK operations (GameObjects, components, animator controllers, expression menus and parameters) that a user could inspect or reproduce by hand.
+2. **Thin core library.** Core functionality is a small library of simple, single-purpose functions that each perform one ordinary Unity operation. Higher-level features are composed from these, never from hidden state.
+3. **Reproducible and reversible builds.** The built avatar can always be regenerated from its source objects and removed again without leaving traces. The source avatar is never modified destructively.
+4. **Editable build steps.** The build is a visible, ordered list of steps. Users can inspect, reorder, disable or add steps.
+5. **Abstract only with a clear line down.** A higher-level abstraction is allowed only when it is obvious which plain Unity operations it performs.
+
+## Layout
+
+- `package.json`: VPM package manifest
+- `Runtime/`: components that live on avatars (`Dab.Runtime` assembly). Must not reference `UnityEditor`.
+- `Editor/`: editor tooling, viewport UI and build steps (`Dab.Editor` assembly)
+- `Documentation~/`: package documentation (folders ending in `~` are ignored by Unity's importer)
+
+## Unity specifics
+
+- Target: Unity 2022.3 with the VRChat Avatars SDK (see `package.json`).
+- Commit the `.meta` file of every asset and folder. Packages installed by VCC/ALCOM are read-only, and Unity ignores assets without a `.meta` there. When adding a file without Unity running, create its `.meta` with a new random GUID; never copy or reuse a GUID.
+- Local development: clone or symlink this repository into a test project's `Packages/` folder so it loads as an embedded package.
+- An MCP server for the Unity Editor (`mcp-unity`) may be available for inspecting scenes, reading console logs, recompiling scripts and running tests. It only works while the Editor is open with the test project loaded.
+
+## Work tracking
+
+Problems and planned work are tracked in GitHub issues. Reference the issue number in commits and pull requests (`Refs #12`, `Fixes #12`).
+
+## Commits
+
+- One logical change per commit.
+- Subject line in the imperative mood, at most 72 characters, no trailing period (`Add blendshape toggle build step`).
+- Optional body after a blank line explaining why the change was made.
+- Do not commit generated Unity folders (`Library/`, `Temp/`, `Logs/`), local agent files, or secrets.

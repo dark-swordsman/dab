@@ -1,0 +1,23 @@
+# Local agent instructions and scratch space (never committed)
+CLAUDE.local.md
+CLAUDE.local.md.meta
+AGENTS.local.md
+AGENTS.local.md.meta
+.scratch/
+.claude/settings.local.json
+
+# Unity project folders (if a test project is ever opened from here)
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+[Oo]bj/
+[Uu]ser[Ss]ettings/
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+.DS_Store
+Thumbs.db

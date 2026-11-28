@@ -1,0 +1,14 @@
+{
+  "name": "com.dab.avatar-builder",
+  "displayName": "DAB Avatar Builder",
+  "version": "0.0.1",
+  "unity": "2022.3",
+  "description": "In-viewport avatar building tools for VRChat avatars in Unity.",
+  "license": "MIT",
+  "url": "https://github.com/dark-swordsman/dab",
+  "vpmDependencies": {
+    "com.vrchat.avatars": ">=3.7.0"
+  },
+  "legacyFolders": {},
+  "legacyFiles": {}
+}
