@@ -27,6 +27,7 @@ Rules for both:
 
 - One folder per feature, described by the `README.md` inside it. Sub-features are child folders; related features at the same level are sibling folders. Paths read like routes (`Goals~/build-pipeline/checks/README.md`).
 - Folder names are lowercase kebab-case.
+- A goal planned for a later stage starts with a `Status: later.` line.
 - Each `README.md` describes its feature and lists its child folders with links.
 - Link related features to each other with relative links.
 - `Documentation~/` mirrors the folder structure of `Goals~/` where the same feature exists in both.
