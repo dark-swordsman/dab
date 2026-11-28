@@ -13,3 +13,4 @@ Building a VRChat avatar should need only the Hierarchy, the Project files and t
 - [build-pipeline](build-pipeline/README.md): how configuration turns into a working avatar, incrementally or from scratch
 - [avatar-data](avatar-data/README.md): where per-avatar configuration and generated assets are stored
 - [viewport-ui](viewport-ui/README.md): the in-viewport customizer
+- [extensibility](extensibility/README.md): custom steps, macros and manual workflows (later)
