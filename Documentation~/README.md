@@ -4,4 +4,7 @@ How the system works as currently implemented. Each feature is a Markdown file n
 
 For intended behavior and design direction, see [Goals~](../Goals~/README.md).
 
-Nothing is implemented yet.
+## Systems
+
+- [avatar-data](avatar-data.md): the avatar marker component
+- [viewport-ui](viewport-ui.md): the avatar overlay in the Scene view
