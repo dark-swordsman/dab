@@ -11,6 +11,7 @@ A Unity package (VPM format, installable through VCC or ALCOM) that adds an in-v
 - `package.json`: VPM package manifest
 - `Runtime/`: components that live on avatars (`Dab.Runtime` assembly). Must not reference `UnityEditor`.
 - `Editor/`: editor tooling, viewport UI and build steps (`Dab.Editor` assembly)
+- `Tests/Editor/`: edit-mode tests (`Dab.Tests.Editor` assembly). To run them in a test project, list `com.dab.avatar-builder` under `testables` in its `Packages/manifest.json`.
 - `Documentation~/`: how the system works as implemented
 - `Goals~/`: how the system is intended to work
 - `Tools~/`: development scripts (not part of the installed package)
